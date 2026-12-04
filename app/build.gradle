@@ -1,0 +1,65 @@
+plugins {
+  id 'com.android.application'
+  id 'org.jetbrains.kotlin.android'
+  id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+android {
+  namespace 'com.paopao.files'
+  compileSdk 34
+
+  defaultConfig {
+    applicationId 'com.paopao.files'
+    minSdk 28
+    targetSdk 34
+    versionCode 7
+    versionName '1.0.6'
+  }
+
+  // 正式包用青春版自有正式密钥（paopao-youth），路径与口令由环境变量给，源码里不带。
+  signingConfigs {
+    release {
+      def path = System.getenv('PAOPAO_FILES_KEYSTORE_PATH')
+      if (path != null) {
+        storeFile file(path)
+        storePassword System.getenv('PAOPAO_FILES_KEYSTORE_PASSWORD') ?: ''
+        keyAlias System.getenv('PAOPAO_FILES_KEY_ALIAS') ?: ''
+        keyPassword System.getenv('PAOPAO_FILES_KEY_PASSWORD') ?: ''
+      }
+    }
+  }
+
+  buildTypes {
+    release {
+      minifyEnabled true
+      shrinkResources true
+      proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+      signingConfig signingConfigs.release.storeFile != null ? signingConfigs.release : signingConfigs.debug
+    }
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+  kotlinOptions { jvmTarget = '17' }
+  buildFeatures {
+    compose true
+    aidl true
+    buildConfig true
+  }
+}
+
+dependencies {
+  def composeBom = platform('androidx.compose:compose-bom:2024.09.03')
+  implementation composeBom
+  implementation 'androidx.core:core-ktx:1.13.1'
+  implementation 'androidx.activity:activity-compose:1.9.2'
+  implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.8.6'
+  implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.8.6'
+  implementation 'androidx.compose.ui:ui'
+  implementation 'androidx.compose.foundation:foundation'
+  implementation 'androidx.compose.material3:material3'
+  implementation 'androidx.compose.material:material-icons-extended'
+  implementation 'com.google.zxing:core:3.5.3'
+}

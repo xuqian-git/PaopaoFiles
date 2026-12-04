@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 整张图标（自带圆角，独立 App 启动图标用）。 由跑跑桌面 tools/gen-glass-icons.py 生成，改图请改脚本再生成，别手改。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M24,0h60a24,24 0 0 1 24,24v60a24,24 0 0 1 -24,24h-60a24,24 0 0 1 -24,-24v-60a24,24 0 0 1 24,-24z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="108">
+                    <item android:offset="0" android:color="#FF22303A" />
+                    <item android:offset="1" android:color="#FF0F1519" />
+                </gradient>
+            </aapt:attr>
+    </path>
+    <group android:scaleX="0.4" android:scaleY="0.4" android:translateX="-26" android:translateY="4">
+        <group android:pivotX="200" android:pivotY="196" android:scaleY="0.1154">
+    <path android:pathData="M122,196a78,78 0 1,0 156,0a78,78 0 1,0 -156,0z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="200" android:centerY="196" android:gradientRadius="78">
+                    <item android:offset="0" android:color="#73000000" />
+                    <item android:offset="1" android:color="#00000000" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        </group>
+        <path android:pathData="M130,74Q130,64 140,64L178,64Q185,64 189,70L196,80L260,80Q270,80 270,90L270,176Q270,186 260,186L140,186Q130,186 130,176Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="64" android:endX="0" android:endY="186">
+                    <item android:offset="0" android:color="#FF2F86E0" />
+                    <item android:offset="1" android:color="#FF1557A6" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <group android:rotation="7" android:pivotX="220" android:pivotY="110">
+        <path android:pathData="M182,70h68a6,6 0 0 1 6,6v66a6,6 0 0 1 -6,6h-68a6,6 0 0 1 -6,-6v-66a6,6 0 0 1 6,-6z" android:fillColor="#FFCFE6FF" />
+        </group>
+        <group android:rotation="-5" android:pivotX="190" android:pivotY="110">
+        <path android:pathData="M154,68h76a6,6 0 0 1 6,6v72a6,6 0 0 1 -6,6h-76a6,6 0 0 1 -6,-6v-72a6,6 0 0 1 6,-6z" android:fillColor="#FFF6F9FD" />
+        <path android:pathData="M162.5,82h41.0a2.5,2.5 0 0 1 2.5,2.5v0.0a2.5,2.5 0 0 1 -2.5,2.5h-41.0a2.5,2.5 0 0 1 -2.5,-2.5v-0.0a2.5,2.5 0 0 1 2.5,-2.5z" android:fillColor="#FFB9C6D6" />
+        <path android:pathData="M162,93h58a2,2 0 0 1 2,2v0a2,2 0 0 1 -2,2h-58a2,2 0 0 1 -2,-2v0a2,2 0 0 1 2,-2z" android:fillColor="#FFD3DCE7" />
+        <path android:pathData="M162,102h52a2,2 0 0 1 2,2v0a2,2 0 0 1 -2,2h-52a2,2 0 0 1 -2,-2v0a2,2 0 0 1 2,-2z" android:fillColor="#FFD3DCE7" />
+        </group>
+        <path android:pathData="M126,116Q126,106 136,106L264,106Q274,106 273,116L268,178Q267,188 257,188L143,188Q133,188 132,178Z" android:fillAlpha="0.96">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="126" android:startY="106" android:endX="184.8" android:endY="188">
+                    <item android:offset="0" android:color="#FF8ED3FF" />
+                    <item android:offset="1" android:color="#FF2F8CF0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M126,116Q126,106 136,106L264,106Q274,106 273,116L268,178Q267,188 257,188L143,188Q133,188 132,178Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="106" android:endX="0" android:endY="134.7">
+                    <item android:offset="0" android:color="#8CFFFFFF" />
+                    <item android:offset="1" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M150,166h26a4,4 0 0 1 4,4v0a4,4 0 0 1 -4,4h-26a4,4 0 0 1 -4,-4v0a4,4 0 0 1 4,-4z" android:fillColor="#8CFFFFFF" />
+        <path android:pathData="M127,116Q127,107 136,107L264,107Q273,107 272,116" android:strokeColor="#80FFFFFF" android:strokeWidth="1.5" android:strokeLineCap="round" />
+    </group>
+</vector>
